@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+id btnChangeCity
+id btnSetAlarm
+id btnSleepNow
+id btnWakeAt
+id cardCycle
+id chip10
+id chip15
+id chip25
+id chipCustom
+id chipGroupFallAsleep
+id rvCycles
+id tvBadge
+id tvDetails
+id tvModeDescription
+id tvSunriseHint
+id tvTime
+id tvWeatherInfo
+id tvWeatherTitle
+layout activity_main
+layout item_sleep_cycle
